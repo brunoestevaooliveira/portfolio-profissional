@@ -1,0 +1,34 @@
+{
+  "name": "portfolio-profissional",
+  "version": "1.0.0",
+  "description": "Portfólio profissional moderno e responsivo para desenvolvedores",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --open=/",
+    "dev": "live-server --port=3000 --open=/",
+    "build": "echo 'No build process needed for static site'",
+    "deploy": "echo 'Deploy to your preferred hosting service'"
+  },
+  "keywords": [
+    "portfolio",
+    "website",
+    "html",
+    "css",
+    "javascript",
+    "responsive",
+    "professional"
+  ],
+  "author": "Bruno Estevão Oliveira",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brunoestevaooliveira/portfolio-profissional.git"
+  },
+  "homepage": "https://brunoestevaooliveira.github.io/portfolio-profissional",
+  "bugs": {
+    "url": "https://github.com/brunoestevaooliveira/portfolio-profissional/issues"
+  }
+}
